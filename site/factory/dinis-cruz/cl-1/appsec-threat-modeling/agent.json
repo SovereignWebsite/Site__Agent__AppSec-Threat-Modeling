@@ -11,19 +11,19 @@
   "fingerprint": "sha256:98fd4f8f5a1c927a",
   "signing_fingerprint": "sha256:cf6eaef495493983"
  },
- "state": "set-up done (🟣 to 🟢); JML review asked; asking Dinis what to model first",
+ "state": "set-up done; JML passed (Site__Agent__JML edc57d0); licence with cl-1.licence-to-operate; asking Dinis what to model first",
  "title": "🟡 🙋 🛡️ cl-1.appsec.threat-modeling@dinis (gen 1)",
  "waiting_on": [
-  {
-   "what": "JML re-check of conditions TM1 to TM6",
-   "who": "cl-1.jml@dinis gen 5",
-   "since": "2026-12-11T21:12Z"
-  },
   {
    "what": "what to model first",
    "who": "Dinis Cruz, in this session",
    "since": "2026-12-11T21:12Z"
+  },
+  {
+   "what": "licence round",
+   "who": "cl-1.licence-to-operate@dinis gen 4",
+   "since": "2026-12-11T21:17Z"
   }
  ],
- "updated": "2026-12-11T21:16Z"
+ "updated": "2026-12-11T21:17Z"
 }

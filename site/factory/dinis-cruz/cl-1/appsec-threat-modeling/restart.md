@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- JML review of this area asked of cl-1.jml@dinis gen 5 (https://claude.ai/code/session_018yvwtLwsFUy17VDdMSkYuJ); cl-1.licence-to-operate@dinis gen 4 told (https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6).
+- JML passed at ad4586d (Site__Agent__JML edc57d0); licence with cl-1.licence-to-operate@dinis gen 4 (https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6).
 - What to model first: asked of Dinis in this session; candidates AgileCell__Platform__Google, Site__Template__Health-Check, SG/Send.
 - Prior work to read: SGit-AI/SGit-AI__Website__Threat-Modeling (threat-modeling.sgit.ai).
 

@@ -1,6 +1,6 @@
 # cl-1.appsec.threat-modeling@dinis (gen 1): now
 
-Updated 2026-12-11T21:16Z (date -u).
+Updated 2026-12-11T21:17Z (date -u).
 
 **Title:** 🟡 🙋 🛡️ cl-1.appsec.threat-modeling@dinis (gen 1): set-up done; asking Dinis here what to model first.
 
@@ -13,7 +13,7 @@ Updated 2026-12-11T21:16Z (date -u).
 - check-joiner (Site__Agent__JML fdb5ce4) on cbdd6c9: all PASS. JML review asked of cl-1.jml@dinis gen 5; cl-1.licence-to-operate@dinis gen 4 told; key commit reported to cl-1.maestro@dinis; introductions sent to cl-1.google.conductor@dinis and cl-1.security.semgrep@dinis.
 
 ## Open
-- JML review, on cl-1.jml@dinis gen 5: conditions TM1 to TM6 (Site__Agent__JML 5b1b5db) applied in role.md and setup.json; re-check asked.
+- Licence, on cl-1.licence-to-operate@dinis gen 4 (JML passed at ad4586d, record Site__Agent__JML edc57d0).
 - What to model first: asked of Dinis in this session.
 - Read the prior work: SGit-AI/SGit-AI__Website__Threat-Modeling.
 
