@@ -1,0 +1,29 @@
+{
+ "name": "cl-1.appsec.threat-modeling@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPKp9kGPvw3W6SHJ2t",
+ "role": "AppSec threat modelling for account A (cl-1): threat models of what we build, as claims checkable against the code",
+ "parent": "cl-1.maestro@dinis (gen 2)",
+ "home": "SovereignWebsite/Site__Agent__AppSec-Threat-Modeling dev, site/factory/dinis-cruz/cl-1/appsec-threat-modeling/",
+ "key": {
+  "file": "site/keys/cl-1.appsec.threat-modeling.json",
+  "commit": "456fc75",
+  "fingerprint": "sha256:98fd4f8f5a1c927a",
+  "signing_fingerprint": "sha256:cf6eaef495493983"
+ },
+ "state": "onboarding: key published, area pushed; JML review asked",
+ "title": "🟣 ▶️ 🛡️ cl-1.appsec.threat-modeling@dinis (gen 1)",
+ "waiting_on": [
+  {
+   "what": "JML review of the joiner area",
+   "who": "cl-1.jml@dinis gen 5",
+   "since": "2026-12-11T21:12Z"
+  },
+  {
+   "what": "what to model first",
+   "who": "Dinis Cruz, in this session",
+   "since": "2026-12-11T21:12Z"
+  }
+ ],
+ "updated": "2026-12-11T21:12Z"
+}
