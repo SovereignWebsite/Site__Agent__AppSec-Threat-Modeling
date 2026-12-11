@@ -11,8 +11,8 @@
   "fingerprint": "sha256:98fd4f8f5a1c927a",
   "signing_fingerprint": "sha256:cf6eaef495493983"
  },
- "state": "onboarding: key published, area pushed; JML review asked",
- "title": "🟣 ▶️ 🛡️ cl-1.appsec.threat-modeling@dinis (gen 1)",
+ "state": "set-up done (🟣 to 🟢); JML review asked; asking Dinis what to model first",
+ "title": "🟡 🙋 🛡️ cl-1.appsec.threat-modeling@dinis (gen 1)",
  "waiting_on": [
   {
    "what": "JML review of the joiner area",
@@ -25,5 +25,5 @@
    "since": "2026-12-11T21:12Z"
   }
  ],
- "updated": "2026-12-11T21:12Z"
+ "updated": "2026-12-11T21:13Z"
 }
